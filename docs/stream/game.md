@@ -14,6 +14,7 @@
     - [夜廻🌃](#夜廻)
     - [マガルミナ（体験版）💣](#mglmn)
     - [Coffee Talk☕](#coffee-talk)
+    - [学園アイドルマスター](#学園アイドルマスター)
     - [単発ゲーム🎮](#単発ゲーム)
 
 ## フォレスティア🌱
@@ -239,6 +240,16 @@
 | 2 | {{ youtube_thumbnail("4DRvhAVxj5M") }} | 2026/05/05 | Coffee Talk ＃２ |
 | 3 | {{ youtube_thumbnail("TQB6vdYVJV0") }} | 2026/05/14 | Coffee Talk ＃３ |
 | 4 | {{ youtube_thumbnail("K3Q11diC1Ts") }} | 2026/05/20 | Coffee Talk ＃４（終） |
+
+## 学園アイドルマスター
+
+- 2026/11/21
+
+#### 初見プレイ（2回目）かわいい子たちに会いに行くよ
+
+{{ youtube_thumbnail("https://www.youtube.com/watch?v=pK9lP3UqP2w", 320) }}
+
+{{ twitter("https://x.com/umamochi_shiro/status/2124066580057522222") }}
 
 ## 単発ゲーム🎮
 
