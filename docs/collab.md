@@ -30,10 +30,6 @@
 
 {{ twitter("https://x.com/umamochi_shiro/status/2092971366278635648") }}
 
-{{ twitter("https://x.com/umamochi_tama/status/2099525728849309997") }}
-
-{{ twitter("https://x.com/umamochi_shiro/status/2099784833400754352") }}
-
 {{ twitter("https://x.com/umamochi_shiro/status/2116505315315511361") }}
 
 ## 案件
