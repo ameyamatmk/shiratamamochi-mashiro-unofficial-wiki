@@ -30,25 +30,9 @@
 
     {{ twitter("https://x.com/umamochi_shiro/status/2106582775717617952") }}
 
-    ### 餅姫学園の制服（2026/09/14）
-
-    {{ twitter("https://x.com/umamochi_tama/status/2099525728849309997") }}
-
     ### キービジュアル（2026/09/02）
 
     {{ twitter("https://x.com/umamochi_shiro/status/2095105142555296038") }}
-
-    ### いろいろましろさん：Skeb（2026/07/14）
-
-    {{ twitter("https://x.com/umamochi_tama/status/2077018364480987562") }}
-
-    ### ショート褐色ましろさん：Skeb（2026/07/01）
-
-    {{ twitter("https://x.com/umamochi_tama/status/2072173399837921740") }}
-
-    ### 賢い天使のましろさん：Skeb（2026/06/05）
-
-    {{ twitter("https://x.com/umamochi_tama/status/2062815787988246928") }}
 
     ### チャイナ：Skeb（2026/05/17）
 
