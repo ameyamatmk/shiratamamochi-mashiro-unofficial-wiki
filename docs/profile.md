@@ -42,7 +42,7 @@
 |----------|--------|
 | :simple-youtube: YouTube | [@shiratamamochi_mashiro](https://www.youtube.com/@shiratamamochi_mashiro) |
 | :simple-x: (旧Twitter) | [@umamochi_shiro](https://x.com/umamochi_shiro) |
-| :material-palette-outline: Skeb | [@umamochi_tama](https://skeb.jp/@umamochi_tama) |
+| :material-palette-outline: Skeb | [@umamochi_shiro](https://skeb.jp/@umamochi_shiro) |
 | :simple-homeassistantcommunitystore: BOOTH | [shiratamamochima](https://shiratamamochima.booth.pm/) |
 | :simple-pixiv: pixivFANBOX | [shiratamamo](https://shiratamamo.fanbox.cc/) |
 | マシュマロ | [メッセージをおくる](https://marshmallow-qa.com/captxiloq5czcnx) |
