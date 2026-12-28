@@ -9,8 +9,6 @@
     - [けものティータイム☕](#けものティータイム非公開)
     - [ガーティックフォン☎](#ガーティックフォンgartic-phone)
     - [ライブピクト](#ライブピクト)
-    - [gogh: Focus with Your Avatar🖼](#gogh-focus-with-your-avatar)
-    - [お絵かきチャット](#お絵かきチャット)
     - [夜廻🌃](#夜廻)
     - [マガルミナ（体験版）💣](#mglmn)
     - [Coffee Talk☕](#coffee-talk)
@@ -137,58 +135,6 @@
 {{ youtube_thumbnail("https://www.youtube.com/watch?v=PZqH-BtefCk", 320) }}
 
 {{ twitter("https://x.com/umamochi_shiro/status/1985043772879831248") }}
-
-## gogh: Focus with Your Avatar🖼
-
-ルームに参加したい場合は gogh をインストールしよう！
-
-[公式サイト](https://gogh.gg/jp){ .md-button }
-
-[Steam](https://store.steampowered.com/app/3213850/gogh_Focus_with_Your_Avatar/){ .md-button }
-
-- 作業雑談
-- 2025/12/29 ～
-
-[:simple-youtube: 再生リスト](https://www.youtube.com/playlist?list=PLno8GgQ6NQv2vk8p5WFA_68TD1Ts4vns1){ .md-button }
-
-#### みんなで作業できる、かわいいお部屋を作りたい！✨
-
-{{ youtube_thumbnail("https://www.youtube.com/watch?v=y0ufYZgw9CQ", 320) }}
-
-#### 【作業雑談】チルな夜をいっしょに過ごそ？🌃
-
-{{ youtube_thumbnail("https://www.youtube.com/watch?v=Mq0OovxC0QQ", 320) }}
-
-| # | サムネイル | 配信日 | タイトル |
-|:---:|:----------:|--------|----------|
-| 3 | {{ youtube_thumbnail("Ykfi1kG8ZtM") }} | 2026/01/26 | まったりチルな夜におしゃべりしよ～🌙 |
-| 4 | {{ youtube_thumbnail("cSlxRmrnGM8") }} | 2026/02/16 | 癒しの屋外ルームを作るよ🌱 |
-| 5 | {{ youtube_thumbnail("4FYSWC7U5lU") }} | 2026/02/23 | ゆったり静かな夜のおしゃべり、たまに作業🌃 |
-| 6 | {{ youtube_thumbnail("KpZvvaZv7QQ") }} | 2026/03/30 | 寝る前のチル作業雑談🌃 |
-| 7 | {{ youtube_thumbnail("RY9djmSVfUE") }} | 2026/08/11 | 夏なので、ビーチのお部屋を作ろう🍉🌊 |
-| 8 | {{ youtube_thumbnail("vuVwXdrxMpE") }} | 2026/08/12 | 夏のビーチでまったり一緒に作業しよ🏝🌊 |
-
-#### ましろは心の隙間を埋めたい【白玉餅ましろ切り抜き】
-
-{{ youtube_thumbnail("https://www.youtube.com/watch?v=4GGiKBfGvQw", 320) }}
-
-#### スクリーンショット
-
-{{ twitter("https://x.com/umamochi_shiro/status/2002295089276788943") }}
-
-{{ twitter("https://x.com/umamochi_shiro/status/2005559267760415112") }}
-
-{{ twitter("https://x.com/umamochi_shiro/status/2008577649338437913") }}
-
-## お絵かきチャット
-
-- 2026/01/12
-
-#### 【参加型絵チャ】夜のまったりおえかき雑談🌙【白玉餅ましろ】
-
-{{ youtube_thumbnail("https://www.youtube.com/watch?v=UWWyJqz5Ous", 320) }}
-
-{{ twitter("https://x.com/umamochi_shiro/status/2010371590060667013") }}
 
 ## 夜廻🌃
 

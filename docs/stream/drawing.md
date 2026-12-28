@@ -2,9 +2,6 @@
 
 [:simple-youtube: おえかき｜のんびりおえかき✏️（再生リスト）](https://www.youtube.com/playlist?list=PLno8GgQ6NQv02u3bS1pJTOWbqTpeUkYGk){ .md-button }
 
-!!! tip ""
-    **お絵かきチャット** の配信は [ゲーム配信](game.md) ページに掲載しています。
-
 {{ thumbnail_notice() }}
 
 ## 2024年
@@ -89,6 +86,14 @@
 {{ twitter("https://x.com/umamochi_shiro/status/1962455287186837850") }}
 
 ## 2026年
+
+### お絵かきチャット：【参加型絵チャ】夜のまったりおえかき雑談🌙
+
+| # | サムネイル | 配信日 |
+|---|:----------:|--------|
+| ♯１ | {{ youtube_thumbnail("UWWyJqz5Ous") }} | 2026/01/12 |
+
+{{ twitter("https://x.com/umamochi_shiro/status/2010371590060667013") }}
 
 ### おしゃべりしながらいろいろな表情の白玉餅を描く✏
 

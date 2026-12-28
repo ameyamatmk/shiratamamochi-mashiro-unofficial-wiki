@@ -1,23 +1,24 @@
-# 雑談企画
+# 雑談配信
 
 [:simple-youtube: 雑談｜まったりおしゃべり☕️（再生リスト）](https://www.youtube.com/playlist?list=PLno8GgQ6NQv14zj7PLzq4SCgSt-ULgkcQ){ .md-button }
 
 !!! tip ""
-    **gogh** や **お絵かきチャット** の配信は [ゲーム配信](game.md) ページに掲載しています。  
     **ASMR雑談** の配信は [ASMR配信](asmr.md) ページに掲載しています。
 
 {{ thumbnail_notice() }}
 
 ??? note "目次"
-    - [雑談、記念配信](#雑談記念配信)
+    - [記念配信、お知らせ](#記念配信お知らせ)
+    - [雑談](#雑談)
     - [ましろさんの"好き"を知る雑談](#ましろさんの好きを知る雑談)
     - [マシュマロ](#マシュマロ)
     - [作業雑談](#作業雑談)
+    - [gogh: Focus with Your Avatar🖼](#gogh-focus-with-your-avatar)
     - [『作品』を語る会](#作品を語る会)
     - [芋活](#芋活)
     - [白玉餅の研究日記](#白玉餅の研究日記)
 
-## 雑談、記念配信
+## 記念配信、お知らせ
 
 | サムネイル | 配信日 | タイトル |
 |:----------:|------|------|
@@ -33,26 +34,14 @@
 | {{ youtube_thumbnail("wo79AZCvZS4") }} | 2025/12/07 | 2年目、どうしよっか？企画会議！<br><span class="content-sub">・健康は大事<br>・ASMRと歌に期待</span> |
 | {{ youtube_thumbnail("K3wm8vMcMWM") }} | 2025/12/14 | 登録者様１０００人達成しました、本当にありがとう…！<br><span class="content-sub">・耐久配信おかわりの裏側<br>・ビンゴ大会が楽しみ<br>・猫ちゃん</span> |
 | {{ youtube_thumbnail("i2xkyeZdhjk") }} | 2026/01/01 | 【あけおめ配信】新年のごあいさつ、そしておもちを食べる！🎍<br><span class="content-sub">・もちもちもち<br>・3Dを手に入れてリングフィットする日を夢見て<br>・確定申告</span> |
-| {{ youtube_thumbnail("PnDEKakYi-A") }} | 2026/03/14 | 【お部屋訪問】リスナーさんのお部屋、見せて～💓<br><span class="content-sub">・ホワイトデーにリスナーお部屋写真紹介企画！14人参加<br>・みんなのお部屋に遊びに行きたい！またやりたい</span> |
-| {{ youtube_thumbnail("ND3GgSQRi0E") }} | 2026/03/19 | 【深夜雑談】寝る前に、ゆる～くおはなし🌙<br><span class="content-sub">・花粉症疑惑？<br>・コラボ直前に風邪を引いてしまった焦り<br>・「おそらく女性」というマシュマロが今でも気に入っている話<br>・時代の流れの早さ</span> |
 | {{ youtube_thumbnail("AS6-sLjegoM") }} | 2026/04/05 | 【新衣装お披露目あり🌸】お誕生日カウントダウン！<br><span class="content-sub">・誕生日カウントダウン配信初挑戦<br>・新衣装は春っぽい制服（カーディガン、ベスト、三つ編みゆるふわ、ローファー、短めソックス、ベストに隠れ餅がいる）<br>・グッズ（アクリルパネル+ステッカー3種セット）紹介</span> |
-| {{ youtube_thumbnail("prCIfVLmEws") }} | 2026/05/10 | 【お昼雑談】コーヒー飲みながらほっこりしようよ☕ ゆるゆる昼のひととき🤍<br><span class="content-sub">・恐竜・氷河期・宇宙人<br>・「空から美少女が降ってくる」系作品<br>・GW 近況報告<br>・給食の思い出<br>・2周年グッズ構想</span> |
 | {{ youtube_thumbnail("bY3aio9zsPo") }} | 2026/06/02 | 1.5周年＆2000人突破記念✨白玉餅と一緒にお祝いしよう🎉<br><span class="content-sub">・半年間の振り返り<br>・自作ASMR動画「雨の日、図書室で一緒に勉強しよっか」公開予定<br>・甘苺みぷさんとのコラボ雑談告知<br>・今後やりたいこと、2年目の目標「軽い気持ちでいろいろなものに挑戦」</span> |
-| {{ youtube_thumbnail("YEKJePngaeA") }} | 2026/06/06 | 【自己紹介／雑談】白玉餅ましろって誰？ 自己紹介配信やってみた🌸<br><span class="content-sub">・手書きプロフィール帳形式、30問<br>・[手書き画像まとめリンク :simple-x:](https://x.com/umamochi_shiro/status/2063259138617204868)</span> |
-| {{ youtube_thumbnail("OZlW6pfFHwE") }} | 2026/07/07 | 【七夕企画】みんなの願いごとを聞かせて🎋✨<br><span class="content-sub">・短冊23枚を笹に飾る<br>・健康祈願・腰痛・世界平和<br>・夏にやりたいこと：ホラゲー、百物語、カメレオン参加型、gogh でビーチ空間作り</span> |
-| {{ youtube_thumbnail("hCYlJjNQzTY") }} | 2026/07/10 | 【雑談】ゆったりまったり、お話しましょ～🎀<br><span class="content-sub">・歌ってみた「少女レイ」公開<br>・ポケモンでたとえるなら何タイプ？<br>・オーディオインターフェイスを買い替えた<br>・好きなボカロP<br>・鋼の錬金術師を視聴中</span> |
 | {{ youtube_thumbnail("F18eC5AgrDA") }} | 2026/07/31 | 【重大告知！！📢】でっかいお知らせがあります！<br><span class="content-sub">・スタジオを借りての生配信、歌メイン<br>・日記・晩御飯やイラストのボツ・ラフ公開など<br>・6月頃「最近一番よくできたサムネ」と言っていたのが今回の告知サムネ<br>・猫背・変な走り方がバレないか心配<br>・VRChatに興味あり、3D後にやりたいことを一緒に考えたい</span> |
 | {{ youtube_thumbnail("UncUl9xzY58") }} | 2026/08/26 | 【#白玉餅ましろ3Dお披露目】ましろもちもちわーるど、開演🤍✨<br><span class="content-sub">・3Dお披露目に緊張、お水休憩<br>・VTuber活動1年半、3Dになるのは夢の1つだった<br>・「まだまだ伸び代がある、餅だけにね」</span> |
 | {{ youtube_thumbnail("lsquDiMtkDc") }} | 2026/08/29 | 【3Dお披露目振り返り配信】お披露目ライブ…見てくれたかな？一緒に振り返りしよう～！<br><span class="content-sub">・3Dお披露目ライブの振り返り<br>・緊張しすぎて当日の記憶がほぼない<br>・ステージ演出はお任せ、「アイドルっぽいステージ」「空のような場所」<br>・インスト6曲の制作依頼と事前収録したコーラスの裏話<br>・長袖バージョンとロングヘアを初公開、髪の動きが「クラゲみたい」<br>・今後はVRChat・MMDダンス・3Dでの作業配信やASMRに挑戦したい</span> |
-| {{ youtube_thumbnail("h1Opo3nX-ac") }} | 2026/10/31 | 【ハロウィン雑談】お菓子、いただいてもよろしいでしょうか？🍭<br><span class="content-sub">・甘苺みぷさんとのコラボ歌ってみた「仮装狂騒曲」公開<br>・「今まで歌った中で1番難しかった」早口パート、約2ヶ月の練習<br>・パート分け・2人分の衣装・立ち絵差分の裏話<br>・歌ってみた動画をみんなで同時視聴<br>・チャンネル登録者4000人突破<br>・好きなお菓子：チョコパイ、ポテチ しあわせバタ～、アルフォート、ハッピーターン、ピザポテト</span> |
-| {{ youtube_thumbnail("HsfiUmK7Yqs") }} | 2026/11/28 | 【昼雑談】Vpoyoを使ってみる！かわいい白玉餅を見て…<br><span class="content-sub">・ライティング、目やからだが「ぽよん」と揺れる動き<br>・マイク・ドリンク・スマホ・コントローラー・ゲーミングチェア・カウンターチェア<br>・背景のグラデーション・透過・ステージ風・光の粒子エフェクト<br>・画像を持てる機能・自動カメラ切り替え・手持ちカメラで壁ドンごっこ<br>・今年買ってよかったもの：デュアルモニター・フライパン・自動調理ポット<br>・今年一番お金を使ったのは……</span> |
 | {{ youtube_thumbnail("CouQYX7govY") }} | 2026/12/02 | 【振り返り配信】2年目の白玉餅を振り返る<br><span class="content-sub">・[目標の達成度まとめ :simple-x:](https://x.com/umamochi_shiro/status/2128135457531896077)<br>・登録者目標2000人に対し現在4348人、1年で約4倍に<br>・夏に3Dになる目標を達成、3Dお披露目ライブまで実現。一番の思い出<br>・コラボ歌ってみた「仮装狂騒曲」実現<br>・フライパンをティファールに買い替え、料理が楽しくなった<br>・ボイス販売は準備中<br>・リスナーの思い出話（夜廻、心霊物件、gogh、白玉餅の研究日記など）</span> |
 | {{ youtube_thumbnail("bsUw7avgX5M") }} | 2026/12/03 | 【2周年記念】活動始めてからもう2年が経つらしいです…！お知らせもあるよ<br><span class="content-sub">・2周年グッズを12/3〜12/10に受注販売<br>・2周年記念MMD歌ってみた「Booo!」この後公開<br>・3Dモデルでお着替えができるようになった<br>・22時プレミア公開を同時視聴<br>・「踊ってるけど踊ってない、でも踊ってる」<br>・衣装はVRoidで自作できそうなので勉強中</span> |
 | {{ youtube_thumbnail("-OW6v8WTv-E") }} | 2026/12/06 | 【企画会議】3年目の白玉餅は一体どうなってしまうんですか…？<br><span class="content-sub">・3年目の目標は登録者1万人「行けなくても殴んないでね」<br>・オリジナル衣装2着（2D・3D問わず）、オリジナル曲、ボイス、お絵かき、動画を増やしたい<br>・昼間も収録やASMRができるように防音室が欲しい<br>・ASMRはシャンプー・美容室・よしよしお姉さん・ダウナー系・焚き火や雨の環境音が候補<br>・歌ってみたはボカロ・学マス・美少女ゲームソング・ヤンデレソングなどを検討<br>・2/22の猫配信<br>・美少女ゲーム感想会の題材選び<br>・焼き芋のスタンプを制作</span> |
-
-### 自己紹介画像まとめ（2026/06/06）
-
-{{ twitter("https://x.com/umamochi_shiro/status/2063259138617204868") }}
 
 ### 3Dお披露目配信（2026/08/26）
 
@@ -66,6 +55,23 @@
 | BGM | 壱子 | [:simple-x: @ichigo69tabetai](https://x.com/ichigo69tabetai) | |
 | 『ましろもちもちわーるど！』動画制作 | パオンヌ | [:simple-x: @Paonnnu\_](https://x.com/Paonnnu_) | |
 | 曲名タイトルデザイン | Iray9 | [:simple-x: @\_Iray9\_](https://x.com/_Iray9_) | |
+
+## 雑談
+
+| サムネイル | 配信日 | タイトル |
+|:----------:|------|------|
+| {{ youtube_thumbnail("PnDEKakYi-A") }} | 2026/03/14 | 【お部屋訪問】リスナーさんのお部屋、見せて～💓<br><span class="content-sub">・ホワイトデーにリスナーお部屋写真紹介企画！14人参加<br>・みんなのお部屋に遊びに行きたい！またやりたい</span> |
+| {{ youtube_thumbnail("ND3GgSQRi0E") }} | 2026/03/19 | 【深夜雑談】寝る前に、ゆる～くおはなし🌙<br><span class="content-sub">・花粉症疑惑？<br>・コラボ直前に風邪を引いてしまった焦り<br>・「おそらく女性」というマシュマロが今でも気に入っている話<br>・時代の流れの早さ</span> |
+| {{ youtube_thumbnail("prCIfVLmEws") }} | 2026/05/10 | 【お昼雑談】コーヒー飲みながらほっこりしようよ☕ ゆるゆる昼のひととき🤍<br><span class="content-sub">・恐竜・氷河期・宇宙人<br>・「空から美少女が降ってくる」系作品<br>・GW 近況報告<br>・給食の思い出<br>・2周年グッズ構想</span> |
+| {{ youtube_thumbnail("YEKJePngaeA") }} | 2026/06/06 | 【自己紹介／雑談】白玉餅ましろって誰？ 自己紹介配信やってみた🌸<br><span class="content-sub">・手書きプロフィール帳形式、30問<br>・[手書き画像まとめリンク :simple-x:](https://x.com/umamochi_shiro/status/2063259138617204868)</span> |
+| {{ youtube_thumbnail("OZlW6pfFHwE") }} | 2026/07/07 | 【七夕企画】みんなの願いごとを聞かせて🎋✨<br><span class="content-sub">・短冊23枚を笹に飾る<br>・健康祈願・腰痛・世界平和<br>・夏にやりたいこと：ホラゲー、百物語、カメレオン参加型、gogh でビーチ空間作り</span> |
+| {{ youtube_thumbnail("hCYlJjNQzTY") }} | 2026/07/10 | 【雑談】ゆったりまったり、お話しましょ～🎀<br><span class="content-sub">・歌ってみた「少女レイ」公開<br>・ポケモンでたとえるなら何タイプ？<br>・オーディオインターフェイスを買い替えた<br>・好きなボカロP<br>・鋼の錬金術師を視聴中</span> |
+| {{ youtube_thumbnail("h1Opo3nX-ac") }} | 2026/10/31 | 【ハロウィン雑談】お菓子、いただいてもよろしいでしょうか？🍭<br><span class="content-sub">・甘苺みぷさんとのコラボ歌ってみた「仮装狂騒曲」公開<br>・「今まで歌った中で1番難しかった」早口パート、約2ヶ月の練習<br>・パート分け・2人分の衣装・立ち絵差分の裏話<br>・歌ってみた動画をみんなで同時視聴<br>・チャンネル登録者4000人突破<br>・好きなお菓子：チョコパイ、ポテチ しあわせバタ～、アルフォート、ハッピーターン、ピザポテト</span> |
+| {{ youtube_thumbnail("HsfiUmK7Yqs") }} | 2026/11/28 | 【昼雑談】Vpoyoを使ってみる！かわいい白玉餅を見て…<br><span class="content-sub">・ライティング、目やからだが「ぽよん」と揺れる動き<br>・マイク・ドリンク・スマホ・コントローラー・ゲーミングチェア・カウンターチェア<br>・背景のグラデーション・透過・ステージ風・光の粒子エフェクト<br>・画像を持てる機能・自動カメラ切り替え・手持ちカメラで壁ドンごっこ<br>・今年買ってよかったもの：デュアルモニター・フライパン・自動調理ポット<br>・今年一番お金を使ったのは……</span> |
+
+### 自己紹介画像まとめ（2026/06/06）
+
+{{ twitter("https://x.com/umamochi_shiro/status/2063259138617204868") }}
 
 ## ましろさんの"好き"を知る雑談
 
@@ -151,6 +157,48 @@
 | {{ youtube_thumbnail("EAJLwMmdtXA") }} | 2026/09/16 | おしゃべりしよ～🌼午後のゆったり作業配信 |
 | {{ youtube_thumbnail("_ntBaYPhhNA") }} | 2026/10/13 | おしゃべりしながら、午後もまったりがんばろう☕✨ |
 | {{ youtube_thumbnail("TzhqCQJJs0s") }} | 2026/12/24 | 今日はクリスマスイブ🎄✨ですが、お昼はまったり作業タイムよ！ |
+
+## gogh: Focus with Your Avatar🖼
+
+ルームに参加したい場合は gogh をインストールしよう！
+
+[公式サイト](https://gogh.gg/jp){ .md-button }
+
+[Steam](https://store.steampowered.com/app/3213850/gogh_Focus_with_Your_Avatar/){ .md-button }
+
+- 作業雑談
+- 2025/12/29 ～
+
+[:simple-youtube: 再生リスト](https://www.youtube.com/playlist?list=PLno8GgQ6NQv2vk8p5WFA_68TD1Ts4vns1){ .md-button }
+
+#### みんなで作業できる、かわいいお部屋を作りたい！✨
+
+{{ youtube_thumbnail("https://www.youtube.com/watch?v=y0ufYZgw9CQ", 320) }}
+
+#### 【作業雑談】チルな夜をいっしょに過ごそ？🌃
+
+{{ youtube_thumbnail("https://www.youtube.com/watch?v=Mq0OovxC0QQ", 320) }}
+
+| # | サムネイル | 配信日 | タイトル |
+|:---:|:----------:|--------|----------|
+| 3 | {{ youtube_thumbnail("Ykfi1kG8ZtM") }} | 2026/01/26 | まったりチルな夜におしゃべりしよ～🌙 |
+| 4 | {{ youtube_thumbnail("cSlxRmrnGM8") }} | 2026/02/16 | 癒しの屋外ルームを作るよ🌱 |
+| 5 | {{ youtube_thumbnail("4FYSWC7U5lU") }} | 2026/02/23 | ゆったり静かな夜のおしゃべり、たまに作業🌃 |
+| 6 | {{ youtube_thumbnail("KpZvvaZv7QQ") }} | 2026/03/30 | 寝る前のチル作業雑談🌃 |
+| 7 | {{ youtube_thumbnail("RY9djmSVfUE") }} | 2026/08/11 | 夏なので、ビーチのお部屋を作ろう🍉🌊 |
+| 8 | {{ youtube_thumbnail("vuVwXdrxMpE") }} | 2026/08/12 | 夏のビーチでまったり一緒に作業しよ🏝🌊 |
+
+#### ましろは心の隙間を埋めたい【白玉餅ましろ切り抜き】
+
+{{ youtube_thumbnail("https://www.youtube.com/watch?v=4GGiKBfGvQw", 320) }}
+
+#### スクリーンショット
+
+{{ twitter("https://x.com/umamochi_shiro/status/2002295089276788943") }}
+
+{{ twitter("https://x.com/umamochi_shiro/status/2005559267760415112") }}
+
+{{ twitter("https://x.com/umamochi_shiro/status/2008577649338437913") }}
 
 ## 『作品』を語る会
 
