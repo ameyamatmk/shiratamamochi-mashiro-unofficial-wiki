@@ -24,6 +24,7 @@ def _save_cache(cache: dict) -> None:
     CACHE_FILE.write_text(
         json.dumps(cache, ensure_ascii=False, indent=2),
         encoding="utf-8",
+        newline="\n",
     )
 
 
