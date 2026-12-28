@@ -93,7 +93,7 @@
 | {{ youtube_thumbnail("MeOQFk35_yM") }} | 2026/06/11 | 最近全然できてないから美少女ゲームのおすすめ教えてください…🥹<br><span class="content-sub">・カルタグラすごくよかった<br>・夏にやりたい作品<br>・アオイトリ、アマツツミ<br>・好きな声優<br>・ホラーの夏にしたい</span> |
 | {{ youtube_thumbnail("zd_eFGFYlSI") }} | 2026/09/11 | 【美少女ゲーム雑談】最近プレイした作品や、その他いろいろ語りましょう…💟<br><span class="content-sub">・殻の少女コンプリートボックス<br>・素晴らしき日々の水上由岐のフィギュア<br>・プレイ中は夏の終わりのニルヴァーナ<br>・萌えも事件も欲しい<br>・王様恋愛、高宮くれはが好み、衣装差分6種類は偉い<br>・ルートチャートを見るのが好き</span> |
 | {{ youtube_thumbnail("9dHzFQ1GRXs") }} | 2026/12/25 | 【2026年】聖なる夜の性癖ビンゴ大会！🎄(今年もケーキ、あるよ♡)<br><span class="content-sub">・[大会の概要 :simple-x:](https://x.com/umamochi_shiro/status/2130977713712419253)<br>・ハッシュタグは [:simple-x: ＃2026白玉餅聖癖ビンゴ大会](https://x.com/hashtag/2026白玉餅聖癖ビンゴ大会)<br>・候補は昨年の75個から100個に増量、ましろさんの選んだ24個と一致したらチェック、真ん中は「百合」で固定<br>・1位〜5位の景品は描き下ろしアイコン [:simple-x: 投稿](https://x.com/umamochi_shiro/status/2137123626814144658) / [:simple-x: 1位](https://x.com/umamochi_shiro/status/2137133595907207390) / [:simple-x: 3位](https://x.com/umamochi_shiro/status/2137225486413815905) / [:simple-x: 4位](https://x.com/umamochi_shiro/status/2137184363175714951) / [:simple-x: 5位](https://x.com/umamochi_shiro/status/2137131373546881332)</span> |
-| {{ youtube_thumbnail("YvMHKUFjvUE") }} | 2026/12/26 | 【美少女ゲーム雑談】今年やった作品や来年やりたい作品を話そ！<br><span class="content-sub">・今年のお気に入りはカルタグラと青い空のカミュ<br>・アメイジング・グレイスを1週間でクリア<br>・来年はまず殻ノ少女3部作、1作目を語る会もやりたい<br>・きまテン3、覗怪も楽しみ<br>・ずっとやりたい金色ラブリッチェ、カタハネ、FLOWERS<br>・エロゲの箱は大きさが愛しい、裏面を見るのが好き</span> |
+| {{ youtube_thumbnail("YvMHKUFjvUE") }} | 2026/12/26 | 【美少女ゲーム雑談】今年やった作品や来年やりたい作品を話そ！<br><span class="content-sub">・今年のお気に入りはカルタグラと青い空のカミュ<br>・アメイジング・グレイスを1週間でクリア<br>・来年はまず殻ノ少女3部作、1作目を語る会もやりたい<br>・きまテン3楽しみ<br>・金色ラブリッチェ、カタハネ、FLOWERSをやりたい<br>・エロゲの箱は大きさが愛しい、裏面を見るのが好き</span> |
 
 #### ビンゴカード（性癖ビンゴ大会）
 
