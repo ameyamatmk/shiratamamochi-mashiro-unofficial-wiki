@@ -17,6 +17,7 @@
 | {{ youtube_thumbnail("Q8dijRutA4I") }} | 2026/08/06 | 甘苺みぷ | たまごしろっぷコラボ｜後編　理想の美少女ゲームキャラを考えよう！（理想のキャラを本気で作る） |  |
 | {{ youtube_thumbnail("LXSxq26cKx8") }} | 2026/08/27 | 甘苺みぷ | たまごしろっぷコラボ｜番外編　理想の美少女ゲームキャラを考えよう！（キャラボイス初公開） | [:simple-x: 甘苺みぷ ポスト](https://x.com/amaimipu/status/2092971265166569872) |
 | - | 2026/10/09 | 進堂シン（進シン堂） | M3秋2026（10/25）頒布シングルの楽曲『夏空少女』にボーカル参加 | [:simple-x: 告知](https://x.com/umamochi_shiro/status/2108561258152923577) |
+| {{ youtube_thumbnail("URUxzWQuE6c") }} <br>※甘苺みぷチャンネル内 | 2026/10/20 | 甘苺みぷ | たまごしろっぷコラボ｜性癖食わず嫌い王決定戦 | [:simple-x: 甘苺みぷ 「ろっぷ」](https://x.com/amaimipu/status/2112539188029784174) / [:simple-x: 白玉餅ましろ「ろっぷ」](https://x.com/umamochi_shiro/status/2112540098495688976) |
 | {{ youtube_thumbnail("gn4sTai8L3c") }} <br>※甘苺みぷチャンネル内 | 2026/10/31 | 甘苺みぷ | たまごしろっぷ 歌ってみた「仮装狂騒曲」（原曲: 初星学園／学園アイドルマスター）。イラストは白玉餅ましろが担当 | [:simple-x: 告知](https://x.com/umamochi_shiro/status/2116488155687969272) / [:simple-x: 甘苺みぷ ポスト](https://x.com/amaimipu/status/2116489526235566555) / [:simple-x: 衣装](https://x.com/umamochi_shiro/status/2116505315315511361) |
 | - | 2026/12/10 | 進堂シン（進シン堂） | コミックマーケット109（12/30）頒布の4曲入りEP『夏空少女は淡く笑むfeat.白玉餅ましろ』にゲストボーカル参加 | [:simple-x: 告知](https://x.com/umamochi_shiro/status/2130955373171581320) |
 | {{ youtube_thumbnail("esBpNx4dpa8") }} | 2026/12/18 | 甘苺みぷ | たまごしろっぷコラボ｜忘年会（マシュマロ読み） |  |
