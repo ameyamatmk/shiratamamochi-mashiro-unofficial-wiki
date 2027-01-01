@@ -75,6 +75,10 @@ nav:
       - 衣装・モデル: costume.md
       - 制作者: credits.md
       - 活動年表: history.md
+  - 配信カレンダー:
+      - 2026年: calendar/2026.md
+      - 2025年: calendar/2025.md
+      - 2024年: calendar/2024.md
   - イラスト:
       - 自画像: illustrations/portrait.md
       - お絵かき: illustrations/fanwork.md

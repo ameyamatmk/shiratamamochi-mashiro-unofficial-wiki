@@ -15,6 +15,7 @@
 | {{ youtube_thumbnail("6T2XhgnmJXE") }} | 2026/07/10 | 少女レイ | みきとP（ボーカロイド） |
 | {{ youtube_thumbnail("Py0cuG5LxF4") }} | 2026/08/30 | Blue Skies | 夢乃ゆき（スカイコード） |
 | {{ youtube_thumbnail("cMQgiODz2MA") }} | 2026/12/03 | Booo! | TOKOTOKO（ボーカロイド） |
+| {{ youtube_thumbnail("fkEOG1pA0uc") }} | 2026/12/30 | Close Your Eyes | 彩音（G線上の魔王） |
 
 ## ショート動画
 

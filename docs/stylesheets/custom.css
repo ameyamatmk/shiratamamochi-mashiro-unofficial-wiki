@@ -460,3 +460,170 @@ a:has(img[src*="img.youtube.com"]):hover::before {
 .header-share-icon svg {
   display: block;
 }
+
+/* =========================================
+   配信カレンダー
+   ========================================= */
+
+/* 分類の色（白文字を載せても読める濃さにする） */
+.stream-cat--talk    { --stream-cat-color: #2f6fb5; }
+.stream-cat--event   { --stream-cat-color: #8a6500; }
+.stream-cat--utawaku { --stream-cat-color: #c92a72; }
+.stream-cat--asmr    { --stream-cat-color: #7a4fb8; }
+.stream-cat--drawing { --stream-cat-color: #2e7d32; }
+.stream-cat--game    { --stream-cat-color: #0b7a83; }
+.stream-cat--collab  { --stream-cat-color: #bf4f00; }
+.stream-cat--song    { --stream-cat-color: #a3202c; }
+
+.stream-cal-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.stream-cal__label {
+  padding: 0.15rem 0.3rem;
+  border-radius: 3px;
+  background: var(--stream-cat-color);
+  color: #fff;
+  font-size: 0.6rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.stream-cal {
+  --stream-cal-line: #c0a3b5;
+  --stream-cal-band: #eadbe4;
+  --stream-cal-sat: #cfe0f5;
+  --stream-cal-sun: #f9cfd0;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+  margin: 0.5em 0 1.5em;
+}
+
+[data-md-color-scheme="slate"] .stream-cal {
+  --stream-cal-line: #6f5a66;
+  --stream-cal-band: #46383f;
+  --stream-cal-sat: #2b4263;
+  --stream-cal-sun: #66303a;
+}
+
+.stream-cal__weekday {
+  border-radius: 4px;
+  background: #87687b;
+  color: #fff;
+  font-size: 0.6rem;
+  font-weight: 700;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.stream-cal__day {
+  min-height: 2.4rem;
+  overflow: hidden;
+  border: 1px solid var(--stream-cal-line);
+  border-radius: 4px;
+}
+
+/* 日付の帯 */
+.stream-cal__date {
+  padding: 0 0.3rem;
+  background: var(--stream-cal-band);
+  font-size: 0.6rem;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.stream-cal__day--empty .stream-cal__date {
+  font-weight: 400;
+}
+
+/* 土日の色分け */
+.stream-cal__weekday.stream-cal--sat { background: #4a72a8; }
+.stream-cal__weekday.stream-cal--sun { background: #b84a55; }
+.stream-cal--sat .stream-cal__date { background: var(--stream-cal-sat); }
+.stream-cal--sun .stream-cal__date { background: var(--stream-cal-sun); }
+
+.stream-cal__date-weekday,
+.stream-cal__title {
+  display: none;
+}
+
+.md-typeset .stream-cal__item {
+  display: block;
+  overflow: hidden;
+  margin: 3px;
+  border: 4px solid var(--stream-cat-color);
+  border-radius: 4px;
+}
+
+.md-typeset .stream-cal__item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 0;
+  border-radius: 0;
+}
+
+/* 非公開の配信（サムネイルもリンクもない） */
+.md-typeset .stream-cal__item--private {
+  border-style: dashed;
+}
+
+.stream-cal__private {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 9;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.6rem;
+}
+
+/* 小さいサムネイルでは文字が収まらないので、再生ボタンだけ重ねる */
+a.stream-cal__item:has(img)::before {
+  content: none;
+}
+
+/* 狭い画面では、配信のあった日だけを縦に並べる */
+@media screen and (max-width: 44.984375em) {
+  .stream-cal {
+    display: block;
+  }
+
+  .stream-cal__weekday,
+  .stream-cal__day--empty {
+    display: none;
+  }
+
+  .stream-cal__day {
+    margin-bottom: 0.5rem;
+  }
+
+  .stream-cal__date {
+    font-size: 0.7rem;
+  }
+
+  .stream-cal__date-weekday {
+    display: inline;
+  }
+
+  .md-typeset .stream-cal__item {
+    display: grid;
+    grid-template-columns: 7rem minmax(0, 1fr);
+  }
+
+  .stream-cal__title {
+    display: block;
+    padding: 0.2rem 0.4rem;
+    color: var(--md-typeset-color);
+    font-size: 0.65rem;
+    line-height: 1.4;
+  }
+
+  a.stream-cal__item:has(img)::after {
+    content: none;
+  }
+}
