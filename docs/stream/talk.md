@@ -179,6 +179,8 @@
 
 {{ youtube_thumbnail("https://www.youtube.com/watch?v=Mq0OovxC0QQ", 320) }}
 
+配信日: 2026/01/06
+
 | # | サムネイル | 配信日 | タイトル |
 |:---:|:----------:|--------|----------|
 | 3 | {{ youtube_thumbnail("Ykfi1kG8ZtM") }} | 2026/01/26 | まったりチルな夜におしゃべりしよ～🌙 |
